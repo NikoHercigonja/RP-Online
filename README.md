@@ -28,6 +28,10 @@ Web portal izrađen u PHP-u i MySQL-u kao projekt za kolegije Programiranje web 
 - JSON
 - XAMPP
 
+## Video demonstracija projekta
+
+YouTube - https://youtu.be/-D5jSGSRtV8
+
 ## Pokretanje projekta
 
 1. Kopirati projekt u `htdocs` direktorij XAMPP-a.
