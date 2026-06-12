@@ -1,0 +1,183 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#d9d9d9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a{
+    text-decoration:none;
+    color:black;
+}
+
+header{
+    width:100%;
+    background:white;
+    border-bottom:2px solid #f2b600;
+}
+
+.top-bar{
+    width:1020px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.logo{
+    font-size:48px;
+    font-weight:bold;
+}
+
+.logo span{
+    color:#f2b600;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:40px;
+}
+
+nav a{
+    font-size:14px;
+    text-transform:uppercase;
+}
+
+.container{
+    width:1020px;
+    margin:30px auto;
+}
+
+.section-title{
+    background:#f2b600;
+    color:white;
+    padding:12px;
+    font-weight:bold;
+    font-size:20px;
+}
+
+.news-box{
+    background:#efefef;
+    padding:15px;
+}
+
+.news{
+    display:flex;
+    gap:20px;
+    padding:20px 0;
+    border-bottom:1px solid #ccc;
+}
+
+.news img{
+    width:260px;
+    height:160px;
+    object-fit:cover;
+}
+
+.news-content{
+    flex:1;
+}
+
+.news-content h2{
+    font-family: Georgia, serif;
+    font-size:46px;
+    margin-bottom:15px;
+    font-weight:normal;
+}
+
+.news-content p{
+    font-size:24px;
+    line-height:1.5;
+    color:#444;
+}
+
+.author{
+    font-size:14px !important;
+    text-transform:uppercase;
+    margin-top:10px;
+}
+
+.single-news{
+    width:1020px;
+    margin:30px auto;
+    background:#efefef;
+    padding-bottom:50px;
+}
+
+.single-news img{
+    width:100%;
+}
+
+.single-content{
+    padding:40px;
+}
+
+.single-content h1{
+    font-family:Georgia, serif;
+    font-size:54px;
+    margin-bottom:20px;
+    font-weight:normal;
+}
+
+.single-content p{
+    font-size:24px;
+    line-height:1.8;
+    margin-bottom:20px;
+    color:#333;
+}
+
+footer{
+    background:#4a4a4a;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+
+.form-box{
+    width:1020px;
+    margin:30px auto;
+    background:#efefef;
+    padding:40px;
+}
+
+.form-item{
+    margin-bottom:20px;
+}
+
+.form-item label{
+    display:block;
+    margin-bottom:10px;
+    font-weight:bold;
+}
+
+.form-field-textual{
+    width:100%;
+    padding:12px;
+    font-size:18px;
+}
+
+textarea{
+    resize:none;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    background:#f2b600;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.weather-box{
+    background:#efefef;
+    padding:20px;
+    margin-top:30px;
+}
