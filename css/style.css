@@ -181,3 +181,85 @@ button{
     padding:20px;
     margin-top:30px;
 }
+@media screen and (max-width: 1100px) {
+    .top-bar,
+    .container,
+    .single-news,
+    .form-box {
+        width: 90%;
+    }
+
+    .news-content h2 {
+        font-size: 36px;
+    }
+
+    .news-content p,
+    .single-content p {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .top-bar {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 38px;
+    }
+
+    .news {
+        flex-direction: column;
+    }
+
+    .news img {
+        width: 100%;
+        height: auto;
+    }
+
+    .news-content h2 {
+        font-size: 30px;
+    }
+
+    .news-content p {
+        font-size: 18px;
+    }
+
+    .single-content {
+        padding: 25px;
+    }
+
+    .single-content h1 {
+        font-size: 36px;
+    }
+
+    .single-content p {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .logo {
+        font-size: 30px;
+    }
+
+    .section-title {
+        font-size: 18px;
+    }
+
+    .news-content h2 {
+        font-size: 24px;
+    }
+
+    button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
